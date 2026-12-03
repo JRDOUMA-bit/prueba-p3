@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 Paneles</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="C:\xampp\htdocs\System\CSS\estilos.css">
+
+    <!-- CSS interno -->
+    <style>
+        #panel1 { background-color: #e74c3c; }
+        #panel2 { background-color: #3498db; }
+        #panel3 { background-color: #2ecc71; }
+        #panel4 { background-color: #f39c12; }
+
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .contenedor a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <a href="home.html">
+            <div class="panel" id="panel1">
+                <h2>Home</h2>
+                <p>Ir a la página principal.</p>
+            </div>
+        </a>
+
+        <a href="login.html">
+            <div class="panel" id="panel2">
+                <h2>Inicio de sesión</h2>
+                <p>Ir al login.</p>
+            </div>
+        </a>
+
+        <a href="formulario.html">
+            <div class="panel" id="panel3">
+                <h2>Formulario</h2>
+                <p>Ir al formulario.</p>
+            </div>
+        </a>
+
+        <a href="admin.html">
+            <div class="panel" id="panel4">
+                <h2>Admin</h2>
+                <p>Ir al panel de administración.</p>
+            </div>
+        </a>
+    </div>
+</body>
+</html>
